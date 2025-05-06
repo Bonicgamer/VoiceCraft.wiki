@@ -7,7 +7,7 @@ Go to [The .NET download page](https://dotnet.microsoft.com/en-us/download) and 
 ## Downloading the server
 Navigate to the [Releases](https://github.com/AvionBlock/VoiceCraft/releases) page and select the latest available version for your operating system.
 
-The downloads are formatted as VoiceCraft.***Server***.[**OPERATING SYSTEM**].[**CPU ARCHITECTURE**].zip
+The downloads are formatted as "VoiceCraft.***Server***.[**OPERATING SYSTEM**].[**CPU ARCHITECTURE**].zip"
 *For most users x64 will be fine for "CPU ARCHITECTURE"*
 
 Also download the files:
