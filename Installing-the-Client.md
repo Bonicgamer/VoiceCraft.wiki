@@ -1,10 +1,18 @@
 # Installing the Client
 
-## Downloading the client
-Navigate to the [Releases](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/releases) page and select the latest available version. Then download the appropriate file for your device. File Descriptions below...
+## IMPORTANT: Download .NET
+Note: This **only** applies if you are using Windows or Linux.
 
-- VoiceCraft.Windows.zip: Packaged zip file for windows version of VoiceCraft. [**REQUIRES YOU TO INSTALL .NET 8.0 DRIVERS.**] (Note, Drivers will install automatically via the `.msix` installer)
-- com.sine.voicecraft.mobile.apk: Packaged app to install the android version of VoiceCraft.
+VoiceCraft relies on .NET 9.0 to be installed if using Windows or Linux.
+Go to [The .NET download page](https://dotnet.microsoft.com/en-us/download) and follow the installation steps.
+
+## Downloading the client
+Navigate to the [Releases](https://github.com/AvionBlock/VoiceCraft/releases) page and select the latest available version for your operating system.
+
+The downloads are formatted as VoiceCraft.***Client***.[OPERATING SYSTEM].[CPU ARCHITECTURE].zip
+*For most users x64 will be fine for "CPU ARCHITECTURE"*
+
+So if you are a Windows user you would download the file `VoiceCraft.Client.Windows.x64.zip`
 
 ## Windows
 Once downloaded. Extract the `zip` file.
@@ -43,3 +51,8 @@ Open the installer `.msix` file and click on `Install`
 Once installed, The application should start by itself after the installation however, to start the application again, You can just go to the windows start menu and click on the application.
 
 ![Screenshot 2024-03-02 181210](https://github.com/SineVector241/VoiceCraft-MCBE_Proximity_Chat/assets/69619913/178e4fa3-396a-4aac-8d66-2a8cc8a17efc)
+
+## Linux
+Once downloaded. Extract the `zip` file.
+
+Simply run the `VoiceCraft.Client.Linux` file.
